@@ -16,4 +16,4 @@ Este projeto realiza uma análise de vendas utilizando Python, com foco em gera�
 Praticar análise de dados e visualização, como parte da minha transição para a área de dados.
 
 💼 Sobre mim
-Buscando oportunidade como Analista de Dados Jr (PCD)
+Buscando oportunidade como Analista de Dados Jr 
